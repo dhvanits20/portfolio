@@ -2,28 +2,31 @@
 @import "aos/dist/aos.css";
 
 @theme {
-  --color-primary: #ff0000;
-  --font-sans: 'Inter', system-ui, sans-serif;
+  --color-primary: #dc2626;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-serif: 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background-color: #000000;
+  background-color: #050507;
   color: #ffffff;
   overflow-x: hidden;
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #111111;
+  background: #0d0d10;
 }
 ::-webkit-scrollbar-thumb {
-  background: #333333;
+  background: #2c2c34;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
