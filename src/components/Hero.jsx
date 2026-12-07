@@ -11,19 +11,21 @@ const Hero = () => {
   ];
 
   return (
-    <section id="home" className="relative w-full min-h-screen overflow-hidden flex items-center">
-      <div className="absolute inset-0 z-0">
+    <section id="home" className="relative w-full min-h-screen overflow-hidden flex items-center bg-[#050507]">
+      <div className="absolute inset-y-0 right-0 w-full md:w-[76%] lg:w-[72%] z-0">
         <img
           src={profileImg}
           alt="Dhvanit Shah"
-          className="w-full h-full object-cover object-[80%_center] md:object-center"
+          className="w-full h-full object-cover object-[50%_20%] md:object-center brightness-105 contrast-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#050507] via-[#050507]/82 to-[#050507]/25" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#050507] via-transparent to-[#050507]/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#050507] from-0% via-[#050507]/60 via-28% to-transparent to-60% hidden md:block" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#050507]/85 via-[#050507]/50 to-[#050507]/20 md:hidden" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#050507] to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#050507]/60 to-transparent" />
       </div>
 
       <div className="relative z-20 px-6 pt-28 pb-16 md:px-12 max-w-7xl mx-auto flex flex-col justify-center w-full">
-        <div className="max-w-3xl">
+        <div className="max-w-xl lg:max-w-2xl">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
