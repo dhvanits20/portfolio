@@ -19,19 +19,19 @@ const Projects = () => {
       category: 'Full-Stack',
       badge: 'UDP Capstone Project',
       description:
-        'Full-stack MERN platform executing HTML5, Java (.jar via CheerpJ WebAssembly), Python (.py via Pyodide), and 3D (.obj/.mtl via Three.js) apps inside an isolated browser sandbox with JWT/Bcrypt RBAC, anti-tamper /uploads protection (HTTP 403), and jsPDF reports.',
+        'Full-stack MERN platform executing 4 browser runtime environments (HTML5, Java .jar via CheerpJ WebAssembly, Python .py via Pyodide, and 3D .obj/.mtl via Three.js) with 3-tier JWT/Bcrypt RBAC, HTTP 403 /uploads protection, and jsPDF reports.',
       stack: ['MongoDB', 'Express 5', 'React 19', 'Node.js', 'WebAssembly', 'Three.js'],
       github: 'https://github.com/dhvanits20/UDP-Project',
     },
     {
-      title: 'For-Papa — Memory & Media App',
+      title: 'CloudMedia — Asset & Memory Platform',
       category: 'Full-Stack',
       badge: 'Production Deployed',
       description:
         'Containerized full-stack web application featuring asynchronous FastAPI endpoints, MongoDB (Motor) persistence, JWT/Bcrypt auth, and Cloudinary media storage.',
       stack: ['FastAPI', 'MongoDB', 'React', 'Tailwind CSS', 'Docker', 'Cloudinary'],
-      github: 'https://github.com/dhvanits20/for-papa',
-      live: 'https://for-papa.vercel.app',
+      github: 'https://github.com/dhvanits20/cloudmedia',
+      live: 'https://cloudmedia-platform.vercel.app',
     },
     {
       title: 'The Sentinel Rail-Grid',

@@ -122,7 +122,7 @@ const Services = () => {
 
         <div className="flex flex-col gap-7 items-center md:block relative z-10 w-full">
           <TagCard
-            number="Feb 2026 – Nov 2026 (Approx.)"
+            number="Feb 2026 – Nov 2026"
             title="Website & Operations Intern"
             subtitle="LJ University (LJICA)"
             text="Built and launched the official Placement & IT web page, maintained multiple university portals (PHP/Laravel, HTML/CSS, Git), handled ~100+ prospective student calls daily, and automated tracking with Power BI & Excel dashboards."

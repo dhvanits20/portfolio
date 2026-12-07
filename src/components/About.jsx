@@ -45,7 +45,7 @@ const About = () => {
               <div className="text-sm font-bold text-white mt-0.5">
                 Entering Sem 6 • Cyber Security Track
               </div>
-              <div className="text-xs text-zinc-400 mt-1">Preparing for CMAT, DET &amp; CUET</div>
+              <div className="text-xs text-zinc-400 mt-1">Sem 4 SPI: 9.17 • Full-Stack &amp; AppSec</div>
             </div>
           </div>
 

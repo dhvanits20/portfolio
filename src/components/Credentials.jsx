@@ -11,7 +11,7 @@ const Credentials = () => {
     {
       icon: FaAward,
       title: 'IEEE Student Member',
-      meta: 'Gujarat Section • ID #102485428',
+      meta: 'Gujarat Section • 2026',
       detail: 'Active IEEE Student Member in good standing through December 2026.',
     },
     {
