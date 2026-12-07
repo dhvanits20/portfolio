@@ -30,7 +30,7 @@ const Hero = () => {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-600/15 border border-red-500/40 text-red-400 text-xs font-bold uppercase tracking-widest mb-6 backdrop-blur-sm"
           >
-            <FaShieldAlt /> B.Sc. IT (Cyber Security Specialization) â€¢ LJ University
+            <FaShieldAlt /> B.Sc. IT (Cyber Security Specialization) • LJ University
           </motion.div>
 
           <motion.h1

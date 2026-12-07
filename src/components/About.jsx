@@ -41,9 +41,9 @@ const About = () => {
               className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
             />
             <div className="absolute bottom-4 left-4 right-4 bg-black/85 backdrop-blur-md border border-red-500/40 rounded-2xl p-4">
-              <div className="text-xs font-bold uppercase tracking-widest text-red-400">LJ University â€¢ B.Sc. IT</div>
+              <div className="text-xs font-bold uppercase tracking-widest text-red-400">LJ University • B.Sc. IT</div>
               <div className="text-sm font-bold text-white mt-0.5">
-                Entering Sem 6 â€¢ Cyber Security Track
+                Entering Sem 6 • Cyber Security Track
               </div>
               <div className="text-xs text-zinc-400 mt-1">Preparing for CMAT, DET &amp; CUET</div>
             </div>
@@ -85,7 +85,7 @@ const About = () => {
           <p className="text-zinc-300 text-base sm:text-lg mb-4 leading-relaxed">
             I&apos;m a B.Sc. IT student at <strong>LJ University, Ahmedabad</strong> (entering 6th Semester with a
             <strong> Semester 5 Cyber Security specialization</strong>). Over the past year, I&apos;ve combined full-stack
-            engineering with real-world university operationsâ€”building the official{' '}
+            engineering with real-world university operations—building the official{' '}
             <a
               href="https://ljku.edu.in/website-placement-home"
               target="_blank"

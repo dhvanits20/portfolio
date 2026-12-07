@@ -5,13 +5,13 @@ const Credentials = () => {
     {
       icon: FaShieldAlt,
       title: 'Deloitte Job Simulations (Forage)',
-      meta: 'Apr â€“ Jun 2025',
+      meta: 'Apr – Jun 2025',
       detail: 'Completed Deloitte Cyber Job Simulation and Data Analytics Job Simulation (Data Analysis & Forensic Technology).',
     },
     {
       icon: FaAward,
       title: 'IEEE Student Member',
-      meta: 'Gujarat Section â€¢ ID #102485428',
+      meta: 'Gujarat Section • ID #102485428',
       detail: 'Active IEEE Student Member in good standing through December 2026.',
     },
     {
@@ -23,7 +23,7 @@ const Credentials = () => {
     {
       icon: FaCertificate,
       title: 'Verified Technical Certifications',
-      meta: 'Coursera â€¢ Microsoft â€¢ IBM â€¢ Simplilearn',
+      meta: 'Coursera • Microsoft • IBM • Simplilearn',
       detail: 'IBM Data Analytics, Yonsei IoT & Cloud, Microsoft 365 Fundamentals (Honors), UC Santa Cruz C/C++, UMich HTML/CSS/JS, Oracle SQL, PHP, Ganpat Univ. Smart AI Safe AI.',
     },
   ];

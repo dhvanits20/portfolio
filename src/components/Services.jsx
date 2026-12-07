@@ -53,7 +53,7 @@ const TagCard = ({ number, title, subtitle, text, link, className, aosDelay, aos
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-bold text-red-400 hover:text-white mt-4 transition-colors"
           >
-            {link.label} â†’
+            {link.label} →
           </a>
         )}
       </div>
@@ -122,7 +122,7 @@ const Services = () => {
 
         <div className="flex flex-col gap-7 items-center md:block relative z-10 w-full">
           <TagCard
-            number="Feb 2026 â€“ Nov 2026 (Approx.)"
+            number="Feb 2026 – Nov 2026 (Approx.)"
             title="Website & Operations Intern"
             subtitle="LJ University (LJICA)"
             text="Built and launched the official Placement & IT web page, maintained multiple university portals (PHP/Laravel, HTML/CSS, Git), handled ~100+ prospective student calls daily, and automated tracking with Power BI & Excel dashboards."
@@ -134,10 +134,10 @@ const Services = () => {
             containerRef={containerRef}
           />
           <TagCard
-            number="2025 â€“ 2026"
+            number="2025 – 2026"
             title="Examination Supervisor"
             subtitle="Tata Consultancy Services (TCS)"
-            text="Supervised high-stakes national and government examinations including CMAT, NEET PG, Railway, and Pharmaceutical examsâ€”enforcing strict protocols, identity verification, and center security."
+            text="Supervised high-stakes national and government examinations including CMAT, NEET PG, Railway, and Pharmaceutical exams—enforcing strict protocols, identity verification, and center security."
             className="md:absolute md:top-[420px] md:left-[4%] lg:left-[8%] md:-rotate-2"
             aosType="fade-right"
             aosDelay="150"
@@ -145,9 +145,9 @@ const Services = () => {
             containerRef={containerRef}
           />
           <TagCard
-            number="2023 â€“ 2025"
+            number="2023 – 2025"
             title="Private Educator"
-            subtitle="Grades 1â€“8 â€¢ Self-Employed"
+            subtitle="Grades 1–8 • Self-Employed"
             text="Taught a comprehensive multi-subject curriculum over two years, adapting lesson plans to individual learning paces and strengthening mentorship and communication skills."
             className="md:absolute md:top-[720px] md:right-[4%] lg:right-[10%] md:rotate-1"
             aosType="fade-left"
@@ -156,10 +156,10 @@ const Services = () => {
             containerRef={containerRef}
           />
           <TagCard
-            number="Jun 2024 â€“ May 2027 (Expected)"
+            number="Jun 2024 – May 2027 (Expected)"
             title="B.Sc. IT (Cyber Security)"
-            subtitle="LJ University â€¢ Entering Sem 6"
-            text="Completed Sem 5 specialization in Cyber Security (Wireshark, Kali Linux, Nmap, Cisco Packet Tracer, OWASP Top 10, Cryptography/PKI). SPI growth: 6.23 â†’ 7.18 â†’ 8.21 â†’ 9.17."
+            subtitle="LJ University • Entering Sem 6"
+            text="Completed Sem 5 specialization in Cyber Security (Wireshark, Kali Linux, Nmap, Cisco Packet Tracer, OWASP Top 10, Cryptography/PKI). SPI growth: 6.23 → 7.18 → 8.21 → 9.17."
             className="md:absolute md:top-[1030px] md:left-[12%] lg:left-[22%] md:-rotate-1"
             aosType="fade-right"
             aosDelay="250"

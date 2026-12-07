@@ -15,7 +15,7 @@ const Projects = () => {
       github: 'https://github.com/dhvanits20/suraksha-saathi-demo',
     },
     {
-      title: 'ENDGAME â€” Multi-Game Web Platform',
+      title: 'ENDGAME — Multi-Game Web Platform',
       category: 'Full-Stack',
       badge: 'UDP Capstone Project',
       description:
@@ -24,7 +24,7 @@ const Projects = () => {
       github: 'https://github.com/dhvanits20/UDP-Project',
     },
     {
-      title: 'For-Papa â€” Memory & Media App',
+      title: 'For-Papa — Memory & Media App',
       category: 'Full-Stack',
       badge: 'Production Deployed',
       description:
