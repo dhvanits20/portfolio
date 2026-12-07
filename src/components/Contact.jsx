@@ -1,87 +1,132 @@
-import React from 'react';
-import { FaEnvelope, FaGithub, FaLinkedin, FaPhone } from 'react-icons/fa';
+﻿import { FaDownload, FaEnvelope, FaGithub, FaLinkedin, FaPhone } from 'react-icons/fa';
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-24 bg-black text-white relative overflow-hidden border-t border-red-600/20">
-      {/* Decorative blurred circles */}
-      <div className="absolute -top-40 -right-40 w-96 h-96 bg-red-900 rounded-full blur-[150px] opacity-40 pointer-events-none" />
-      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-gray-800 rounded-full blur-[150px] opacity-40 pointer-events-none" />
+    <section id="contact" className="py-24 bg-[#050507] text-white relative overflow-hidden border-t border-red-600/20">
+      <div className="absolute -top-40 -right-40 w-96 h-96 bg-red-900 rounded-full blur-[150px] opacity-30 pointer-events-none" />
+      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-zinc-800 rounded-full blur-[150px] opacity-30 pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 flex flex-col md:flex-row gap-16">
-        
-        {/* Contact Info Side */}
-        <div className="w-full md:w-5/12 flex flex-col items-start" data-aos="fade-right">
-          <div className="inline-block border-2 border-red-600 rounded-full px-4 py-1 text-xs font-bold uppercase tracking-widest mb-6 bg-black text-red-600">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 flex flex-col lg:flex-row gap-14">
+        <div className="w-full lg:w-5/12 flex flex-col items-start" data-aos="fade-right">
+          <div className="inline-block border border-red-600/60 rounded-full px-4 py-1 text-xs font-bold uppercase tracking-widest mb-5 bg-red-600/10 text-red-400">
             Get in touch
           </div>
-          <h2 className="text-5xl md:text-6xl font-black mb-6 tracking-tight">
-            Let's build something <span className="text-red-600">great.</span>
+          <h2 className="text-4xl sm:text-5xl font-black mb-5 tracking-tight">
+            Let&apos;s build something <span className="text-red-500">impactful.</span>
           </h2>
-          <p className="text-gray-400 text-lg mb-10 leading-relaxed font-medium">
-            Whether you have a project idea, need a full-stack developer, or just want to connect, feel free to drop a message!
+          <p className="text-zinc-400 text-base mb-8 leading-relaxed">
+            Open to collaborating on full-stack applications, cybersecurity projects, data analytics dashboards, and creative UI motion experiences.
           </p>
 
-          <div className="flex flex-col gap-6 w-full">
-            <a href="mailto:dhvanitcshah172006@gmail.com" className="flex items-center gap-4 group p-4 border-2 border-transparent hover:border-red-600/50 rounded-2xl transition-all">
-              <div className="w-14 h-14 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-red-600 group-hover:text-white transition-colors shadow-[0_0_10px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_20px_rgba(255,0,0,0.5)]">
-                <FaEnvelope className="text-xl" />
+          <div className="flex flex-col gap-4 w-full">
+            <a
+              href="mailto:dhvanitcshah172006@gmail.com"
+              className="flex items-center gap-4 group p-3.5 rounded-2xl bg-[#0b0b0f] border border-zinc-800 hover:border-red-600/60 transition-all"
+            >
+              <div className="w-12 h-12 rounded-xl bg-red-600/15 text-red-400 flex items-center justify-center group-hover:bg-red-600 group-hover:text-white transition-colors">
+                <FaEnvelope className="text-lg" />
               </div>
               <div className="flex flex-col">
-                <span className="text-sm font-bold text-gray-500 uppercase">Email</span>
-                <span className="text-lg font-bold text-white break-all">dhvanitcshah172006@gmail.com</span>
+                <span className="text-xs font-bold text-zinc-500 uppercase">Email</span>
+                <span className="text-sm sm:text-base font-bold text-white break-all">dhvanitcshah172006@gmail.com</span>
               </div>
             </a>
 
-            <a href="tel:+919998322429" className="flex items-center gap-4 group p-4 border-2 border-transparent hover:border-red-600/50 rounded-2xl transition-all">
-              <div className="w-14 h-14 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-red-600 group-hover:text-white transition-colors shadow-[0_0_10px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_20px_rgba(255,0,0,0.5)]">
-                <FaPhone className="text-xl" />
+            <a
+              href="tel:+919998322429"
+              className="flex items-center gap-4 group p-3.5 rounded-2xl bg-[#0b0b0f] border border-zinc-800 hover:border-red-600/60 transition-all"
+            >
+              <div className="w-12 h-12 rounded-xl bg-red-600/15 text-red-400 flex items-center justify-center group-hover:bg-red-600 group-hover:text-white transition-colors">
+                <FaPhone className="text-lg" />
               </div>
               <div className="flex flex-col">
-                <span className="text-sm font-bold text-gray-500 uppercase">Phone</span>
-                <span className="text-lg font-bold text-white">+91 99983 22429</span>
+                <span className="text-xs font-bold text-zinc-500 uppercase">Phone</span>
+                <span className="text-sm sm:text-base font-bold text-white">+91 99983 22429</span>
               </div>
             </a>
 
-            <div className="flex gap-4 mt-4 ml-4">
-              <a href="https://github.com/dhvanits20" target="_blank" rel="noopener noreferrer" className="w-14 h-14 rounded-full border-2 border-white/20 bg-[#111] flex items-center justify-center hover:bg-white hover:text-black transition-all shadow-md">
-                <FaGithub className="text-2xl" />
+            <div className="flex flex-wrap items-center gap-3 mt-3">
+              <a
+                href="https://github.com/dhvanits20"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-800 bg-[#0b0b0f] text-sm font-bold hover:bg-white hover:text-black transition-all"
+              >
+                <FaGithub className="text-lg" /> GitHub
               </a>
-              <a href="https://www.linkedin.com/in/dhvanitshah-/" target="_blank" rel="noopener noreferrer" className="w-14 h-14 rounded-full border-2 border-white/20 bg-[#111] flex items-center justify-center hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] transition-all shadow-md">
-                <FaLinkedin className="text-2xl" />
+              <a
+                href="https://www.linkedin.com/in/dhvanitshah-/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-zinc-800 bg-[#0b0b0f] text-sm font-bold hover:bg-[#0A66C2] hover:border-[#0A66C2] transition-all"
+              >
+                <FaLinkedin className="text-lg" /> LinkedIn
+              </a>
+              <a
+                href="/Dhvanit_Shah_Resume_ATS.pdf"
+                download="Dhvanit_Shah_Resume_ATS.pdf"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-red-600 text-white text-sm font-bold hover:bg-red-700 transition-all"
+              >
+                <FaDownload /> Resume PDF
               </a>
             </div>
           </div>
         </div>
 
-        {/* Contact Form Side */}
-        <div className="w-full md:w-7/12 mt-8 md:mt-0" data-aos="fade-left" data-aos-delay="200">
-          <form action="https://formsubmit.co/dhvanitcshah172006@gmail.com" method="POST" className="bg-[#111] p-8 md:p-10 rounded-3xl border-2 border-gray-800 shadow-[0_0_40px_rgba(255,0,0,0.1)] flex flex-col gap-6">
-            <h3 className="text-2xl font-black mb-2 text-white">Send a Message</h3>
-            
+        <div className="w-full lg:w-7/12" data-aos="fade-left" data-aos-delay="150">
+          <form
+            action="https://formsubmit.co/dhvanitcshah172006@gmail.com"
+            method="POST"
+            className="bg-[#0b0b0f] p-8 md:p-10 rounded-3xl border border-zinc-800 shadow-[0_0_40px_rgba(220,38,38,0.08)] flex flex-col gap-5"
+          >
+            <h3 className="text-2xl font-black text-white">Send a Message</h3>
+
             <div className="flex flex-col gap-2">
-              <label htmlFor="name" className="text-sm font-bold text-gray-400 uppercase">Name</label>
-              <input type="text" id="name" name="name" required placeholder="John Doe" className="w-full bg-black border-2 border-gray-800 rounded-xl px-4 py-3 text-white font-medium focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition-all placeholder-gray-700" />
-            </div>
-            
-            <div className="flex flex-col gap-2">
-              <label htmlFor="email" className="text-sm font-bold text-gray-400 uppercase">Email</label>
-              <input type="email" id="email" name="email" required placeholder="john@example.com" className="w-full bg-black border-2 border-gray-800 rounded-xl px-4 py-3 text-white font-medium focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition-all placeholder-gray-700" />
+              <label htmlFor="name" className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                placeholder="Your Name"
+                className="w-full bg-black border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-600 transition-all placeholder-zinc-600"
+              />
             </div>
 
             <div className="flex flex-col gap-2">
-              <label htmlFor="message" className="text-sm font-bold text-gray-400 uppercase">Message</label>
-              <textarea id="message" name="message" required rows="5" placeholder="Tell me about your project..." className="w-full bg-black border-2 border-gray-800 rounded-xl px-4 py-3 text-white font-medium focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 transition-all resize-none placeholder-gray-700"></textarea>
+              <label htmlFor="email" className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="you@example.com"
+                className="w-full bg-black border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-600 transition-all placeholder-zinc-600"
+              />
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <label htmlFor="message" className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                rows="4"
+                placeholder="Tell me about your project or opportunity..."
+                className="w-full bg-black border border-zinc-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-600 transition-all resize-none placeholder-zinc-600"
+              />
             </div>
 
             <input type="hidden" name="_captcha" value="false" />
 
-            <button type="submit" className="w-full mt-4 bg-red-600 text-white font-black text-lg py-4 rounded-xl hover:bg-red-700 transition-colors shadow-[0_0_15px_rgba(255,0,0,0.4)]">
+            <button
+              type="submit"
+              className="w-full mt-2 bg-red-600 text-white font-bold text-base py-3.5 rounded-xl hover:bg-red-700 transition-colors shadow-[0_0_20px_rgba(220,38,38,0.35)] cursor-pointer"
+            >
               Submit Message
             </button>
           </form>
         </div>
-
       </div>
     </section>
   );
