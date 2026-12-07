@@ -1,4 +1,4 @@
-﻿import { motion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { FaDownload, FaGithub, FaLinkedin, FaShieldAlt } from 'react-icons/fa';
 import profileImg from '../assets/profile.jpeg';
 

@@ -1,4 +1,4 @@
-﻿
+
 const Footer = () => {
   return (
     <footer className="bg-[#0a0a0d] py-8 border-t border-red-600/20">

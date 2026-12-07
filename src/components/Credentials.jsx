@@ -1,4 +1,4 @@
-﻿import { FaAward, FaCertificate, FaShieldAlt, FaUsers } from 'react-icons/fa';
+import { FaAward, FaCertificate, FaShieldAlt, FaUsers } from 'react-icons/fa';
 
 const Credentials = () => {
   const highlights = [

@@ -1,4 +1,4 @@
-﻿import profileImage from '../assets/profile2.jpeg';
+import profileImage from '../assets/profile2.jpeg';
 
 const About = () => {
   const skillGroups = [

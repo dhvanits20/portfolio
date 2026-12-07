@@ -1,4 +1,4 @@
-﻿import { FaDownload, FaEnvelope, FaGithub, FaLinkedin, FaPhone } from 'react-icons/fa';
+import { FaDownload, FaEnvelope, FaGithub, FaLinkedin, FaPhone } from 'react-icons/fa';
 
 const Contact = () => {
   return (

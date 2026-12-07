@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
 
 const Projects = () => {

@@ -1,4 +1,4 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { FaDownload } from 'react-icons/fa';
 
 const Navbar = () => {
